@@ -1,0 +1,19 @@
+<html>
+    <head>
+        <title>lista retete</title>
+
+    </head>
+    <body>
+        <h1>Selectie lista retete:</h1>
+        <ul>
+            {% for recipe in recipes %}
+                <li>
+                    {{recipe.title}} - {{recipe.content}}
+                </li>
+
+            {% endfor %}
+
+        </ul>
+    </body>
+
+</html>
