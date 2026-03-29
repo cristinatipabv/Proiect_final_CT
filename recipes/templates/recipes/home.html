@@ -1,19 +1,23 @@
-<html>
-    <head>
-        <title>lista retete</title>
+{% extends "base.html" %}
 
-    </head>
-    <body>
-        <h1>Selectie lista retete:</h1>
-        <ul>
-            {% for recipe in recipes %}
-                <li>
-                    {{recipe.title}} - {{recipe.content}}
-                </li>
+{% block title %}Recipe List{% endblock%}
 
-            {% endfor %}
+{% block content %}
 
-        </ul>
-    </body>
+    <h1>Selectie lista retete:</h1>
+    <ul>
+         {% for recipe in recipes %}
+           <li>
+             {{recipe.title}} - {{recipe.content}}
+             <a href="{% url 'delete_recipe' recipe.id %}">Delete</a>
 
-</html>
+           </li>
+
+        {% endfor %}
+
+    </ul>
+
+
+
+{% endblock %}
+

@@ -4,12 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0c9c38eb-3648-45dd-a37c-e5bba086661d" name="Changes" comment="update">
-      <change afterPath="$PROJECT_DIR$/recipes/forms.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/recipes/templates/recipes/hello.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/recipes/templates/recipes/home.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/recipes/templates/recipes/recipe_form.html" afterDir="false" />
+    <list default="true" id="0c9c38eb-3648-45dd-a37c-e5bba086661d" name="Changes" comment="update 2 - recipe form&amp;url">
+      <change afterPath="$PROJECT_DIR$/recipes/templates/base.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/recipes/templates/recipes/recipe_confirm_delete.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/recipes/templates/recipes/home.html" beforeDir="false" afterPath="$PROJECT_DIR$/recipes/templates/recipes/home.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/recipes/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/recipes/urls.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/recipes/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/recipes/views.py" afterDir="false" />
     </list>
@@ -91,11 +90,20 @@
       <option name="project" value="LOCAL" />
       <updated>1774705217439</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="update 2 - recipe form&amp;url">
+      <option name="closed" value="true" />
+      <created>1774784242488</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1774784242488</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="update" />
-    <option name="LAST_COMMIT_MESSAGE" value="update" />
+    <MESSAGE value="update 2 - recipe form&amp;url" />
+    <option name="LAST_COMMIT_MESSAGE" value="update 2 - recipe form&amp;url" />
   </component>
 </project>

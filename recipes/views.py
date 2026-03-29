@@ -1,4 +1,4 @@
-from django.shortcuts import render, redirect
+from django.shortcuts import render, redirect, get_object_or_404
 from django.http import HttpResponse
 
 from recipes.forms import RecipeForm
@@ -23,6 +23,14 @@ def create_recipe(request: HttpRequest):
 
     context = {'form': form}
     return render(request, 'recipes/recipe_form.html', context)
+
+def delete_recipe(request: HttpRequest, pk: int):
+    recipe =  get_object_or_404(Recipe, pk=pk)
+    if request.method == 'POST':
+        recipe.delete()
+        return redirect("recipe_list")
+    else:
+        return render(request, 'recipes/recipe_confirm_delete.html', {"recipe": recipe} )
 
 
 def hello_w(request: HttpRequest):
